@@ -118,3 +118,12 @@ Challenges we ran into
 - Webcam tracking improvement
 - Scaling this to be a bigger 3D field
 - New light sensors for the hand-cam to not get distorted by bright lights
+
+## Credits & Acknowledgments
+
+### 3D Printing & Optical Enclosure
+* **Hologram Pyramid Frame:** Based on [3D Hologram Pyramid](https://makerworld.com) by **Ceer_oner** on MakerWorld (Model `#581324`), uniformly scaled to fit a 14-inch display for Pepper's Ghost projection.
+
+### Core Engines & Libraries
+* **[Three.js](https://threejs.org):** Real-time 3D rendering and multi-angle Pepper's Ghost viewport projection.
+* **[MediaPipe](https://google.com):** Computer vision and hand-tracking pipeline.
