@@ -70,7 +70,7 @@ To use the rotary encoders:
 ## Team
 
 
-Add your team members here!
+
 Matthew Cho
 Yi-Kai Cheng
 Jeffrey Ngov
